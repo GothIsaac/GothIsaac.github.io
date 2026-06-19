@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Panel — HuellasFelices</title>
+  <link rel="stylesheet" href="css/panel.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Pacifico&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+<!-- ═══ SIDEBAR ═══ -->
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar-logo">
+    <span class="sb-paw">🐾</span>
+    <span class="sb-brand">HuellasFelices</span>
+  </div>
+
+  <nav class="nav">
+    <a class="nav-item active" data-s="inicio"       onclick="goSection('inicio')">
+      <span>🏠</span><span>Inicio</span></a>
+    <a class="nav-item"        data-s="clientes"     onclick="goSection('clientes')">
+      <span>👥</span><span>Registro de Clientes</span></a>
+    <a class="nav-item"        data-s="solicitantes" onclick="goSection('solicitantes')">
+      <span>📋</span><span>Solicitantes</span></a>
+    <a class="nav-item"        data-s="reportes"     onclick="goSection('reportes')">
+      <span>📊</span><span>Reportes de Adopción</span></a>
+    <a class="nav-item"        data-s="busqueda"     onclick="goSection('busqueda')">
+      <span>🔍</span><span>Búsqueda</span></a>
+    <a class="nav-item"        data-s="ubicacion"    onclick="goSection('ubicacion')">
+      <span>📍</span><span>Ubicación</span></a>
+  </nav>
+
+  <div class="sb-footer">
+    <!-- Redes sociales en el sidebar -->
+    <div class="sb-social">
+      <a href="https://wa.me/529613703453" target="_blank" class="ss-btn ss-wa" title="WhatsApp">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+      </a>
+      <a href="https://instagram.com/Ibris_31uwu" target="_blank" class="ss-btn ss-ig" title="Instagram">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+      </a>
+      <a href="https://facebook.com/Zackske25" target="_blank" class="ss-btn ss-fb" title="Facebook">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+      </a>
+    </div>
+    <button class="logout-btn" onclick="logout()">🚪 Cerrar sesión</button>
+  </div>
+</aside>
+
+<!-- ═══ TOPBAR ═══ -->
+<div class="topbar">
+  <button class="menu-btn" onclick="toggleSidebar()" title="Menú">☰</button>
+  <div class="topbar-title" id="topbar-title">Inicio</div>
+  <div class="topbar-user">
+    <span class="user-av">🐾</span>
+    <div class="user-info">
+      <span id="u-name">—</span>
+      <span class="u-badge" id="u-role">—</span>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ MAIN ═══ -->
+<main class="main">
+
+  <!-- ── INICIO ── -->
+  <section class="sec active" id="sec-inicio">
+    <div class="sec-hdr">
+      <h2>🏠 Panel de Inicio</h2>
+      <p>Resumen general del centro de adopciones</p>
+    </div>
+
+    <!-- Carrusel -->
+    <div class="carousel">
+      <div class="c-track" id="cTrack">
+        <div class="c-slide" style="background:linear-gradient(135deg,#e07b39,#f5c842)">
+          <div class="c-content"><span>🐶</span><h3>¡Adopta un amigo!</h3><p>Dale un hogar lleno de amor a un perrito que lo necesita</p></div>
+        </div>
+        <div class="c-slide" style="background:linear-gradient(135deg,#4a90d9,#a8d8ea)">
+          <div class="c-content"><span>🐱</span><h3>Gatitos esperándote</h3><p>Cientos de felinos buscan su familia perfecta cada día</p></div>
+        </div>
+        <div class="c-slide" style="background:linear-gradient(135deg,#5aad5a,#c8f0c8)">
+          <div class="c-content"><span>🐾</span><h3>Cambia una vida</h3><p>Adoptar es el acto de amor más grande que puedes dar</p></div>
+        </div>
+        <div class="c-slide" style="background:linear-gradient(135deg,#b56bbf,#f0c0f0)">
+          <div class="c-content"><span>❤️</span><h3>Familias felices</h3><p>Más de 500 adopciones exitosas nos llenan de orgullo</p></div>
+        </div>
+      </div>
+      <button class="c-btn c-prev" onclick="cSlide(-1)">‹</button>
+      <button class="c-btn c-next" onclick="cSlide(1)">›</button>
+      <div class="c-dots" id="cDots"></div>
+    </div>
+
+    <!-- Stats -->
+    <div class="stats-grid">
+      <div class="stat-card"><span>👥</span><div><b id="s-cli">0</b><small>Clientes</small></div></div>
+      <div class="stat-card"><span>📋</span><div><b id="s-sol">0</b><small>Solicitantes</small></div></div>
+      <div class="stat-card"><span>🏠</span><div><b id="s-ado">0</b><small>Adopciones</small></div></div>
+      <div class="stat-card"><span>👤</span><div><b id="s-usr">0</b><small>Usuarios</small></div></div>
+    </div>
+
+    <!-- Últimas adopciones -->
+    <div class="card">
+      <h3>🐾 Últimas adopciones registradas</h3>
+      <div class="table-wrap">
+        <table><thead><tr><th>Mascota</th><th>Especie</th><th>Adoptante</th><th>Fecha</th></tr></thead>
+          <tbody id="tb-ult-ado"><tr><td colspan="4" class="empty">Sin registros aún</td></tr></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CLIENTES ── -->
+  <section class="sec" id="sec-clientes">
+    <div class="sec-hdr"><h2>👥 Registro de Clientes</h2><p>Administra la información de los clientes del centro</p></div>
+
+    <div class="card">
+      <h3>➕ Agregar nuevo cliente</h3>
+      <div class="fg">
+        <div class="field"><label>Nombre completo</label><input type="text"   id="c-nombre"  placeholder="Nombre del cliente"/></div>
+        <div class="field"><label>Teléfono</label>       <input type="tel"    id="c-tel"     placeholder="Ej: 555-123-4567"/></div>
+        <div class="field"><label>Correo</label>         <input type="email"  id="c-email"   placeholder="cliente@correo.com"/></div>
+        <div class="field"><label>Dirección</label>      <input type="text"   id="c-dir"     placeholder="Calle, Colonia, Ciudad"/></div>
+        <div class="field"><label>Mascota de interés</label>
+          <select id="c-mascota"><option value="Perro">Perro</option><option value="Gato">Gato</option><option value="Otro">Otro</option></select>
+        </div>
+        <div class="field"><label>Notas</label><input type="text" id="c-notas" placeholder="Observaciones (opcional)"/></div>
+      </div>
+      <p class="err" id="c-err"></p>
+      <button class="btn-pri" onclick="guardarCliente()">💾 Guardar Cliente</button>
+    </div>
+
+    <div class="card">
+      <h3>📋 Clientes registrados</h3>
+      <div class="table-wrap">
+        <table><thead><tr><th>#</th><th>Nombre</th><th>Teléfono</th><th>Correo</th><th>Mascota</th><th>Fecha</th><th></th></tr></thead>
+          <tbody id="tb-cli"><tr><td colspan="7" class="empty">No hay clientes registrados</td></tr></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SOLICITANTES ── -->
+  <section class="sec" id="sec-solicitantes">
+    <div class="sec-hdr"><h2>📋 Solicitantes de Adopción</h2><p>Gestiona las solicitudes de adopción recibidas</p></div>
+
+    <div class="card">
+      <h3>➕ Nueva solicitud</h3>
+      <div class="fg">
+        <div class="field"><label>Nombre completo</label><input type="text"  id="s-nombre"  placeholder="Nombre del solicitante"/></div>
+        <div class="field"><label>Teléfono</label>       <input type="tel"   id="s-tel"     placeholder="555-123-4567"/></div>
+        <div class="field"><label>Correo</label>         <input type="email" id="s-email"   placeholder="correo@ejemplo.com"/></div>
+        <div class="field"><label>Mascota solicitada</label><input type="text" id="s-mascota" placeholder="Nombre o tipo de mascota"/></div>
+        <div class="field"><label>Dirección</label>      <input type="text"  id="s-dir"     placeholder="Domicilio del solicitante"/></div>
+        <div class="field"><label>Motivo de adopción</label><input type="text" id="s-motivo" placeholder="¿Por qué deseas adoptar?"/></div>
+      </div>
+      <p class="err" id="s-err"></p>
+      <button class="btn-pri" onclick="guardarSolicitante()">💾 Registrar Solicitud</button>
+    </div>
+
+    <div class="card">
+      <h3>📋 Lista de solicitudes</h3>
+      <div class="table-wrap">
+        <table><thead><tr><th>#</th><th>Nombre</th><th>Teléfono</th><th>Mascota</th><th>Estado</th><th>Fecha</th><th></th></tr></thead>
+          <tbody id="tb-sol"><tr><td colspan="7" class="empty">No hay solicitudes registradas</td></tr></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── REPORTES ── -->
+  <section class="sec" id="sec-reportes">
+    <div class="sec-hdr"><h2>📊 Reportes de Adopción</h2><p>Estadísticas y registros del proceso de adopciones</p></div>
+
+    <!-- Totales -->
+    <div class="stats-grid">
+      <div class="stat-card accent"><span>🏠</span><div><b id="r-total">0</b><small>Total adopciones</small></div></div>
+      <div class="stat-card"><span>🐶</span><div><b id="r-perro">0</b><small>Perros adoptados</small></div></div>
+      <div class="stat-card"><span>🐱</span><div><b id="r-gato">0</b><small>Gatos adoptados</small></div></div>
+      <div class="stat-card"><span>🐾</span><div><b id="r-otro">0</b><small>Otras especies</small></div></div>
+    </div>
+
+    <!-- Gráfica de barras -->
+    <div class="card">
+      <h3>📈 Adopciones por especie</h3>
+      <div class="chart-wrap">
+        <canvas id="chartEspecies" width="500" height="220"></canvas>
+        <p class="chart-empty" id="chart-empty">Registra adopciones para ver la gráfica</p>
+      </div>
+    </div>
+
+    <!-- Registrar adopción -->
+    <div class="card">
+      <h3>➕ Registrar nueva adopción</h3>
+      <div class="fg">
+        <div class="field"><label>Nombre del adoptante</label><input type="text" id="a-nombre" placeholder="Nombre completo"/></div>
+        <div class="field"><label>Nombre de la mascota</label><input type="text" id="a-mascota" placeholder="Nombre de la mascota"/></div>
+        <div class="field"><label>Especie</label>
+          <select id="a-especie"><option value="Perro">Perro</option><option value="Gato">Gato</option><option value="Otro">Otro</option></select>
+        </div>
+        <div class="field"><label>Notas</label><input type="text" id="a-notas" placeholder="Observaciones opcionales"/></div>
+      </div>
+      <p class="err" id="a-err"></p>
+      <button class="btn-pri" onclick="guardarAdopcion()">💾 Registrar Adopción</button>
+    </div>
+
+    <!-- Tabla adopciones -->
+    <div class="card">
+      <h3>📋 Historial de adopciones</h3>
+      <div class="table-wrap">
+        <table><thead><tr><th>#</th><th>Adoptante</th><th>Mascota</th><th>Especie</th><th>Notas</th><th>Fecha</th><th></th></tr></thead>
+          <tbody id="tb-ado"><tr><td colspan="7" class="empty">Sin adopciones registradas</td></tr></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── BÚSQUEDA ── -->
+  <section class="sec" id="sec-busqueda">
+    <div class="sec-hdr"><h2>🔍 Búsqueda</h2><p>Encuentra cualquier registro del sistema</p></div>
+
+    <div class="card search-card">
+      <div class="search-bar">
+        <input type="text" id="buscar-input" placeholder="🔍 Escribe un nombre, correo, estado..." oninput="buscar()"/>
+        <div class="search-filters">
+          <label><input type="checkbox" id="f-cli"  checked onchange="buscar()"/> Clientes</label>
+          <label><input type="checkbox" id="f-sol"  checked onchange="buscar()"/> Solicitantes</label>
+          <label><input type="checkbox" id="f-ado"  checked onchange="buscar()"/> Adopciones</label>
+          <label><input type="checkbox" id="f-usr"  checked onchange="buscar()"/> Usuarios</label>
+        </div>
+      </div>
+      <div id="buscar-results" class="buscar-results">
+        <p class="empty">Escribe algo para buscar en el sistema...</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── UBICACIÓN ── -->
+  <section class="sec" id="sec-ubicacion">
+    <div class="sec-hdr"><h2>📍 Ubicación de la Tienda</h2><p>Encuéntranos en nuestra sede principal</p></div>
+
+    <div class="card">
+      <div class="location-info">
+        <div class="loc-details">
+          <h3>🐾 HuellasFelices — Sede Central</h3>
+          <p>📍 <strong>Dirección:</strong> Tuxtla Gutiérrez, Chiapas, México</p>
+          <p>📞 <strong>Teléfono:</strong> (961) 000-0000</p>
+          <p>✉️ <strong>Email:</strong> contacto@huellas.com</p>
+          <p>🕘 <strong>Horario:</strong> Lun–Vie 9:00–18:00 · Sáb 9:00–14:00</p>
+          <a class="btn-pri btn-map"
+             href="https://www.google.com/maps/place/Tuxtla+Gutiérrez,+Chiapas/"
+             target="_blank">
+            📍 Ver en Google Maps
+          </a>
+        </div>
+        <!-- Mapa incrustado de Google Maps (iframe) -->
+        <div class="map-frame-wrap">
+          <iframe
+            title="Ubicación HuellasFelices"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d60827.2773793025!2d-93.13369!3d16.75194!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85ecd8f6cbf2e283%3A0xfe95e5cf51cf4b62!2sTuxtla%20Guti%C3%A9rrez%2C%20Chiapas!5e0!3m2!1ses!2smx!4v1680000000000"
+            width="100%" height="380" style="border:0; border-radius:12px;"
+            allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<script src="js/database.js"></script>
+<script src="js/panel.js"></script>
+</body>
+</html>
